@@ -9,3 +9,5 @@ Arithmetic expressions appear in almost every animation system ever created. Bei
 ** a panel for control widgets, eg, sliders, ramp widgets, color widgets
 ** an image previewer
 ** an expression library browser
+
+Use the table of contents at the right to navigate documentation.
